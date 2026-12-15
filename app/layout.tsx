@@ -10,9 +10,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <Script
-          src="https://cdn.truecookieconsent.com/js/latest/banner.js"
-        data-key="tp_ck_n5UHzmVwtvKUqqhQ"
-        data-api="https://demo.trueprivacy.io" async
+          src="http://localhost:3000/banner.js"
+          data-key="tp_ck_s3yeWXvlFlCK392m"
+          data-autoblock
         />
         {children}
       </body>
