@@ -10,9 +10,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <script
-  src="http://localhost:3000/banner.js"
+  src="http://10.40.30.204:3000/banner.js"
   data-key="tp_ck_s3yeWXvlFlCK392m"
-  data-api="http://localhost:3000"
+  data-api="http://10.40.30.204:3000"
   data-autoblock
 ></script>
         {children}
